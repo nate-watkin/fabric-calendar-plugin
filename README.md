@@ -9,7 +9,8 @@ and adds skills that teach the assistant how to use it well.
 
 - **Fabric on your Mac.** [Download it](https://www.fabriccalendar.com/download).
   Your tasks and schedule live in Fabric on your Mac, and the Mac answers each
-  request, so it needs to be on with Fabric running.
+  request when it is on with Fabric running. If you use Fabric Sync, it keeps
+  working while your Mac is off.
 - **A Fabric account.** You create one, or sign in, when you connect.
 
 ## Set it up
@@ -48,7 +49,9 @@ stores nothing.
 When the assistant uses a Fabric tool, the request goes from Claude or ChatGPT
 to Fabric's relay at `mcp.fabriccalendar.com`, which passes it to Fabric on
 your Mac. Fabric answers from the data on your Mac, and the answer comes back
-the same way. The relay does not store requests or answers. The answers can
+the same way. The relay does not store requests or answers. If you use Fabric
+Sync and your Mac is off, Fabric's servers answer from your synced copy
+instead. The answers can
 include your task titles, descriptions, schedule, and project names, and once
 they reach the assistant, its provider's privacy policy applies.
 
