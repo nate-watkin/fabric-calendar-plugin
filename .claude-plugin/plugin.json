@@ -2,7 +2,7 @@
   "name": "fabric-calendar",
   "displayName": "Fabric Calendar",
   "version": "1.1.0",
-  "description": "Your goals, tasks and calendar in one place. Let Claude set and track your goals, plan your week around them and organize your task list with Fabric.",
+  "description": "Let Claude schedule your day, organize your task list and keep track of your goals with the Fabric desktop app.",
   "author": {
     "name": "Fabric Calendar",
     "email": "support@fabriccalendar.com",
@@ -13,12 +13,12 @@
   "repository": "https://github.com/nate-watkin/fabric-calendar-plugin",
   "license": "MIT",
   "keywords": [
-    "goals",
     "calendar",
     "tasks",
     "to-do",
     "planning",
     "schedule",
-    "productivity"
+    "productivity",
+    "goals"
   ]
 }

@@ -1,6 +1,6 @@
 ---
 name: goals
-description: Set, track and plan around the user's goals in Fabric, where goals, tasks and calendar live together. Use when the user mentions goals, resolutions, objectives, OKRs or what they want to achieve this year, quarter or month; asks whether they are on track or what to focus on; wants a goal added, changed or broken into tasks; or asks you to plan or prioritise their time. Read their goals before planning anything.
+description: Set, track and plan around the user's goals in Fabric, where they live alongside the user's calendar and tasks. Use when the user mentions goals, resolutions, objectives, OKRs or what they want to achieve this year, quarter or month; asks whether they are on track or what to focus on; wants a goal added, changed or broken into tasks; or asks you to plan or prioritise their time. Read their goals before planning anything.
 ---
 
 # Goals in Fabric

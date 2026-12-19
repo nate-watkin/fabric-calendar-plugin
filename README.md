@@ -1,8 +1,8 @@
 # Fabric Calendar
 
-Set goals, plan your week around them, capture to-dos, and review how it
-went, from a conversation with Claude or ChatGPT. Your goals, tasks and
-calendar live together in Fabric, so the assistant plans from all three. This plugin connects your AI assistant to
+Plan your day, capture to-dos, keep track of your goals, and review how
+your week went, from a conversation with Claude or ChatGPT. Your calendar,
+tasks and goals live together in Fabric, so the assistant plans from all three. This plugin connects your AI assistant to
 [Fabric](https://www.fabriccalendar.com), the calendar and task app on your Mac,
 and adds skills that teach the assistant how to use it well.
 
@@ -28,23 +28,23 @@ Full guide: [Connect Claude and ChatGPT to Fabric](https://fabric.productlane.co
 
 ## What it can do
 
-- **Goals** (`goals`): reads your goals for the year, quarter or month with
-  the updates you've written, tells you where each stands, adds or changes a
-  goal when you ask, and breaks a goal into tasks.
 - **Plan my day** (`plan-my-day`): reads today's or this week's calendar, your
   open tasks and your goals, proposes when to do what, and puts it on your
   calendar once you agree.
 - **Capture tasks** (`capture-tasks`): turns notes, meetings, and requests into
   tasks with dates, deadlines, and projects, without creating duplicates.
+- **Goals** (`goals`): reads your goals for the year, quarter or month with
+  the updates you've written, tells you where each stands, adds or changes a
+  goal when you ask, and breaks a goal into tasks.
 - **Review my week** (`review-my-week`): compares what you planned with what
   you actually worked, and summarises where the time went and which goals it
   moved.
 - **Track your own work** (`track-your-own-work`): the assistant records the
   work it does for you as tasks in its own lane on your Fabric calendar.
 
-Try: "Set a goal to run a half marathon by June and plan this week around
-it", "Am I on track with my goals?", "Add a task to send the Q3 report by
-Friday", or "Block two hours tomorrow afternoon to work on the launch plan."
+Try: "What's in my task list today?", "Add a task to send the Q3 report by
+Friday", "Block two hours tomorrow afternoon to work on the launch plan", or
+"Am I on track with my goals?"
 
 ## Data and privacy
 

@@ -1,6 +1,6 @@
 ---
 name: plan-my-day
-description: Plan the user's day or week in Fabric around their goals, deadlines and calendar. Use when the user asks what's on their schedule, what to work on next, how to fit work into their day or week, or asks to block out time for tasks.
+description: Plan the user's day or week in Fabric around their calendar, deadlines and goals. Use when the user asks what's on their schedule, what to work on next, how to fit work into their day or week, or asks to block out time for tasks.
 ---
 
 # Plan my day
