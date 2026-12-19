@@ -28,7 +28,9 @@ each task, and each occurrence of a repeating task, it returns:
 Keep it brief and factual:
 
 - what got done;
-- where the time went, grouped by project when there are projects;
+- where the time went, grouped by goal when the user has goals (`get_task`
+  and `search_tasks` name the goals a task is on), otherwise by project;
+- which goals moved this week and which got no time;
 - what was planned but not started, and what was rescheduled repeatedly;
 - unplanned work that took real time.
 
