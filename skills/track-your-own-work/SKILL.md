@@ -35,9 +35,14 @@ work actually starts and stops.
 
 ## 3. Leave notes for whoever comes next
 
-If you learn something the next person (or the next session) needs, add it to
-the task's description with `update_schedule_task`. Read the task with
-`get_task` first, and add to what is there rather than replacing it.
+If you learn something the next person (or the next session) needs, call
+`add_comment` on the task: what you found, what you decided and why, what is
+left. Comments are kept in order and come back from `get_task`, so read them
+when you pick a task up again.
+
+Keep the description for what the task is. If that needs changing, read the
+task with `get_task` first and add to what is there with
+`update_schedule_task` rather than replacing it.
 
 ## Things to keep in mind
 
