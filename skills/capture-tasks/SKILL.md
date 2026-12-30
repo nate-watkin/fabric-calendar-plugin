@@ -1,6 +1,6 @@
 ---
 name: capture-tasks
-description: Add tasks and to-dos to Fabric. Use when the user asks to remember something, add a to-do, turn notes or a meeting into action items, set a deadline, or file tasks under a project.
+description: Add tasks and to-dos to Fabric. Use when the user asks to remember something, add a to-do, turn notes or a meeting into action items, set a deadline, leave a note on a task, or file tasks under a project.
 ---
 
 # Capture tasks
@@ -30,17 +30,35 @@ gave you:
 - a due day: pass `start` alone;
 - a time to work on it: pass `start` and `end`, which puts a block on their
   calendar;
-- a deadline: set `priority_kind` and `priority_deadline`;
+- a deadline or a priority: set `priority_kind` and `priority_deadline` only
+  when the user explicitly asks for one, for example "make the deadline Jan
+  17th" or "make the priority next 2 weeks". Never on your own judgement: not
+  because a task sounds urgent or a date came up in passing. "By Friday" on
+  its own is a due day, so pass `start`;
 - a project: call `list_projects` and pass its `project_id`. If none fits and
   the user wants one, call `create_project` first.
 
 Put context the user gave you (links, notes, who asked for it) in
 `description`.
 
+## 4. Record what the user tells you about a task
+
+Tasks are where what you know about the user's work is kept. When the user
+tells you something about a task that should outlast this conversation (how
+much it matters, who is waiting on it, why it was put off, a date that came up
+without a request to set it), call `add_comment` on that task. You and every
+other agent read the comments back later through `list_schedule` and
+`get_task`.
+
+The same rule as above holds for an existing task: change or clear its
+priority or deadline with `update_schedule_task` only when the user explicitly
+asks. When they tell you something about its urgency without asking for that,
+leave the priority as it is and record what they said in a comment.
+
 Don't use `create_task` for non-work time (use `create_time_block`) or for an
 appointment at a fixed time (use `create_event`).
 
-## 4. Confirm
+## 5. Confirm
 
 List what you created or updated, with any date you set, so the user can
 correct it.
